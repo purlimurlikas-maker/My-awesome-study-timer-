@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width-device-width, initial-scale=1" />
     <title>The awesomest study timer</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -11,6 +12,23 @@
     
     <section>
       <h2>Set your study timer</h2>
+
+        <div class="timer">
+          <span class="timer_part timer_part-hours">00</span>
+          <span class="timer_part">:</span>
+          <span class="timer_part timer_part-minutes">00</span>
+          <span class="timer_part">:</span>
+          <span class="timer_part timer_part-seconds">00</span>
+          <button type="button" class="timer__btn timer__btn--control timer__btn--start">
+            <span class="material-icons"><span class="material-symbols-outlined">play_arrow</span>
+          </button>
+          <button type="button" class="timer__btn timer__btn--reset">
+            <span class="material-icons"><span class="material-symbols-outlined">timer</span>
+          </button>
+        </div> 
       
     </section>
+
+    <script src="script.js" type="module"></script>
   </body>
+</html>
