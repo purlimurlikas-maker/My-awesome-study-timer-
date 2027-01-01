@@ -23,7 +23,6 @@ const subjects = {
     theme: "physics",
     quotes: [
         "Brave souls study physics.",
-        "'Science is not about knowing everything; it is about never stopping the question of why.' - Richard Feynman ",
         "Relax diva, you're going to be a physicist.",
         "Physics is the poetry of the Universe.",
     ]
@@ -63,62 +62,107 @@ const subjects = {
   },
 
   history: {
-    theme: "math",
-    quotes: ["A Math quote goes here.", "Another Math quote."]
+    theme: "history",
+    quotes: [
+      "'The more you know about the past, the better prepared you are for the future.' - Theodore Roosevelt", 
+      "History is not only something we remember. It is something we continue.",
+      "I can't forget my history is HER-story. - Beyoncé",
+      "History is not about memorizing - it's about wondering.",
+      "No. - Rosa Parks",
+    ]
   },
 
   native: {
-    theme: "math",
-    quotes: ["A Math quote goes here.", "Another Math quote."]
+    theme: "native",
+    quotes: [
+      "Confidence is my native language.", 
+      "Speaking your native language is aura."
+    ]
   },
 
   foreign: {
-    theme: "math",
-    quotes: ["A Math quote goes here.", "Another Math quote."]
+    theme: "foreign",
+    quotes: [
+      "'The more languages you have, the more worlds you belong to.' - Marta Dziurosz",
+      "'The limits of my language means the limits of my world.' - Ludwiig Wittgenstein",
+      "Language is the dress of thought.",
+      "To have another language is to posess a second soul.",
+      "Learning a language doesn't open a door, it opens your mind.",
+    ]
   },
 
    music: {
-    theme: "math",
-    quotes: ["A Math quote goes here.", "Another Math quote."]
+    theme: "music",
+    quotes: [
+      "Music truly touches your soul.", 
+      "'Music gives a soul to the universe, wings to the mind, flight to the imagination, and life to everything.' - Plato",
+      "Music isn't heard - it's felt, like colour on the canvas of the soul.",
+      "It's more than music.",
+    ]
   },
 
   science: {
-    theme: "math",
-    quotes: ["A Math quote goes here.", "Another Math quote."]
+    theme: "science",
+    quotes: [
+      "'Science is not about knowing everything; it is about never stopping the question of why.' - Richard Feynman ",
+      "'Curiosity is the core of science.' - Dr. Leslie Brown",
+      "'Be less curious about people and more curious about ideas.' - Marie Curie",
+    ]
   },
 
   astronomy: {
-    theme: "math",
-    quotes: ["A Math quote goes here.", "Another Math quote."]
-  },
-
-  naturalsciences: {
-    theme: "math",
-    quotes: ["A Math quote goes here.", "Another Math quote."]
+    theme: "astronomy",
+    quotes: [
+      "Reach for the stars.", 
+      "The more I learn about space, the smaller I feel.",
+      "'Astronomy compels the soul to look upwards and leads us from this world to another.' - Plato",
+      "You are star dust.",
+      "Sky isn't the limit, because footsteps are on the moon.",
+    ]
   },
 
   psychology: {
-    theme: "math",
-    quotes: ["A Math quote goes here.", "Another Math quote."]
+    theme: "psychology",
+    quotes: [
+      "Your greatest weapon is your mind.", 
+      "'The mind is beautiful because of the paradox. It uses itself to understand itself.' - Adam Elenbaas",
+      "Your brain repeats what you repeatedly feed it.",
+    ]
   },
 
   philosophy: {
-    theme: "math",
-    quotes: ["A Math quote goes here.", "Another Math quote."]
-  },
-
-  reading: {
-    theme: "math",
-    quotes: ["A Math quote goes here.", "Another Math quote."]
+    theme: "philosophy",
+    quotes: [
+      "'The only true wisdom is in knowing you know nothing.' - Socrates", 
+      "'The fears we don't face become our limits' - Robin Sharma",
+      "'Don't climb mountains so the world can see you, climb mountains so you can see the world.' - Epictetus",
+      "'I think, therefore I am.' - René Descartes",
+      "The eyes are useless when the mind is blind.",
+    ]
   },
 
   religiousstudies: {
-    theme: "math",
-    quotes: ["A Math quote goes here.", "Another Math quote."]
+    theme: "religiousstudies",
+    quotes: [
+      "Learn your religion. Do not inherit it.",
+      "Stay faithful, and keep studying.",
+    ]
   },
 
   socialstudies: {
-    theme: "math",
-    quotes: ["A Math quote goes here.", "Another Math quote."]
+    theme: "socialstudies",
+    quotes: [
+      "Education is your passport to a world of possibilities.", 
+      "Education is a privilege.",
+    ]
+  },
+
+  computerscience: {
+    theme: "computerscience",
+    quotes: [
+      "Am I testing my code or is it testing me?", 
+      "Declare variables, not war.",
+      "https://i.pinimg.com/1200x/f9/5a/c8/f95ac8a709e6a133b24f0254c016157b.jpg",
+  ]
   },
   };
