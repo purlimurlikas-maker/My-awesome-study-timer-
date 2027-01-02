@@ -110,17 +110,19 @@ export default class Timer {
 
     static getHTML () {
         return `
+        <section class="timer__container">
         <span class="timer_part timer__part--hours">00</span>
           <span class="timer_part">:</span>
           <span class="timer_part timer__part--minutes">00</span>
           <span class="timer_part">:</span>
           <span class="timer_part timer__part--seconds">00</span>
+          </section>
           <button type="button" class="timer__btn timer__btn--control timer__btn--start">
-            <span class="material-icons"><span class="material-symbols-outlined">play_arrow</span>
+            <span class="material-icons">play_arrow</span>
           </button>
           <div class="timer__inputs" hidden>
           <button type="button" class="timer__btn timer__btn--reset">
-            <span class="material-icons"><span class="material-symbols-outlined">timer</span>
+            <span class="material-icons">timer</span>
           </button>
             <label>Hours <input type="number" class="timer__input--hours" min="0" max="23" step="1" value="0"></label>
             <label>Minutes <input type="number" class="timer__input--minutes" min="0" max="59" step="1" value="0"></label>

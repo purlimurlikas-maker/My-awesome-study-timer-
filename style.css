@@ -5,12 +5,12 @@ body {
   background-position: center;
   background-attachment: fixed;
   color: #E8EEF4;
+  font-family: "Playfair Display", serif;
 }
 
-button {
-  background-color: var(--button-bg, #90A8C0);
-  color: var(--button-text, #000);
-}
+h1 { font-family: 'Playfair Display', serif; font-weight: 900; font-style: italic; font-size: clamp(1.5rem, 3vw, 4rem) }
+h2 { font-family: 'Playfair Display', serif; font-weight: 900; font-style: italic; font-size: clamp(1.25rem, 4vw, 2.5rem) }
+  
 
 .subject {
     background-color: #90A8C0;
@@ -18,8 +18,9 @@ button {
     border: 2px solid #E8EEF4;
     padding: 2px;
     margin: 2px;
-    width: 100px;
+    width: clamp(90px, 18vw, 110px);
     border: 2px solid #3A6090;
+    font-size: clamp(0.5rem, 3vw, 1rem)
 }
 
 .side-bar {
@@ -27,7 +28,7 @@ button {
   border: 3px solid #3A6090;
   backdrop-filter: blur(10px);
   background-color: #E8EEF4;
-  width: 120px;
+  width: clamp(100px, 20vw, 120px);
   position:fixed;
   top: 50px;
   right: 10px;
@@ -35,13 +36,14 @@ button {
   flex-direction: column;
   z-index: 20;
   padding: 10px;
-  height: 650px;
   color: #0A1020;
+  height: clamp(500px, 60vh, 800px);
+  overflow-y:scroll
   }
 
   .timer__part--hours, .timer__part--minutes, .timer__part--seconds, .timer_part {
     color: #E8EEF4;
-    font-size: clamp(1rem, 25vw, 5rem);
+    font-size: clamp(1rem, 20vw, 7rem);
     }
 
     .timer__btn {
@@ -56,15 +58,66 @@ button {
       background-color: #90A8C0;
     }
 
-   .timer__btn--edit, .motivation-button {
+  .timer__btn--edit {
   border-radius: 7px;
   padding: 5px 14px;
   border: 2px solid #3A6090;
   background-color: #E8EEF4;
   color: #000;
   cursor: pointer;
+  height: clamp(2rem, 6vh, 4rem);
+  width: clamp(8rem, 20vw, 12rem);
+  font-family: 'Playfair Display', serif; 
+  font-weight: 900; 
+  font-style: italic; 
+  font-size: clamp(1rem, 1.5vw, 1.5rem); 
+  margin: 10px
 }
 
 .timer__btn--edit:hover, .motivation-button:hover {
   background-color: #90A8C0;
+}
+
+.motivation-button {
+  position: fixed;
+  top: 50px;
+  right: 200px;
+  border-radius: 7px;
+  padding: 5px 14px;
+  border: 2px solid #3A6090;
+  background-color: #E8EEF4;
+  color: #000;
+  cursor: pointer;
+  height: clamp(4rem, 8vh, 8rem);
+  width: clamp(8rem, 20vw, 12rem);
+  font-family: 'Playfair Display', serif; 
+  font-weight: 900; 
+  font-style: italic; 
+  font-size: clamp(1rem, 1.5vw, 1.5rem); 
+  margin: 20px;
+}
+
+.timer__container {
+  width: fit-content;
+  height: fit-content;
+  background-color: #0A1020;
+  border-radius: 10px;
+  padding: 20px;
+  border: 3px solid #90A8C0;
+  position: fixed;
+  top: 40%;
+  left:30%
+}
+
+.timer__btn--control {
+  position: fixed;
+  top:50%;
+  left: 20%;
+}
+
+.playfair-display {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
 }
