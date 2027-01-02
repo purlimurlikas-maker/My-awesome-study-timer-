@@ -1,6 +1,15 @@
 body {
-    background-color: #00022E;
-    color: beige;
+  background-image: var(--wallpaper, none);
+  background-color: #00022E;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #E8EEF4;
+}
+
+button {
+  background-color: var(--button-bg, #90A8C0);
+  color: var(--button-text, #000);
 }
 
 .subject {
@@ -10,19 +19,52 @@ body {
     padding: 2px;
     margin: 2px;
     width: 100px;
+    border: 2px solid #3A6090;
 }
 
-.sidebar {
+.side-bar {
  border-radius: 12px;
-  border: 3px solid #fea5be;
+  border: 3px solid #3A6090;
   backdrop-filter: blur(10px);
-  background-color: rgba(0, 0, 0, 0.25);
-  width: 150px;
+  background-color: #E8EEF4;
+  width: 120px;
   position:fixed;
-  top: 170px;
+  top: 50px;
   right: 10px;
-  left: 900px;
   display: flex;
   flex-direction: column;
   z-index: 20;
+  padding: 10px;
+  height: 650px;
+  color: #0A1020;
   }
+
+  .timer__part--hours, .timer__part--minutes, .timer__part--seconds, .timer_part {
+    color: #E8EEF4;
+    font-size: clamp(1rem, 25vw, 5rem);
+    }
+
+    .timer__btn {
+      border-radius: 7px;
+      height:40px;
+      width:40px;
+      background-color: #E8EEF4;
+      border: 2px solid #3A6090;
+    }
+
+    .timer__btn:hover {
+      background-color: #90A8C0;
+    }
+
+   .timer__btn--edit, .motivation-button {
+  border-radius: 7px;
+  padding: 5px 14px;
+  border: 2px solid #3A6090;
+  background-color: #E8EEF4;
+  color: #000;
+  cursor: pointer;
+}
+
+.timer__btn--edit:hover, .motivation-button:hover {
+  background-color: #90A8C0;
+}

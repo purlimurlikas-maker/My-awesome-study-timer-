@@ -122,7 +122,7 @@ export default class Timer {
           <button type="button" class="timer__btn timer__btn--reset">
             <span class="material-icons"><span class="material-symbols-outlined">timer</span>
           </button>
-            <label>Hours <input type="number" class="timer__input--hours" min="0" max="999" step="1" value="0"></label>
+            <label>Hours <input type="number" class="timer__input--hours" min="0" max="23" step="1" value="0"></label>
             <label>Minutes <input type="number" class="timer__input--minutes" min="0" max="59" step="1" value="0"></label>
             <label>Seconds <input type="number" class="timer__input--seconds" min="0" max="59" step="1" value="0"></label>
             </div>
